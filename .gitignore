@@ -1,0 +1,15 @@
+# Model weights and dataset are large: do NOT commit them (use GitHub Releases)
+*.keras
+*.h5
+*.pth
+data/
+# Secrets
+kaggle.json
+.env
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+.DS_Store
